@@ -68,4 +68,7 @@ Commands:
 Expected result:
   After password/key auth, the cursor sits idle with no shell prompt because `-N` tells OpenSSH not to execute a remote command. Closing that `cmd.exe` window, pressing `Ctrl+C`, or suspending/powering off the VM tears down the tunnel. Adding `-o ServerAliveInterval=60` helps prevent idle disconnects.
 
-  
+ ![alt text](<Screenshot 2026-12-23 005904.png>) 
+ ![alt text](<Screenshot 2026-12-23 010616.png>) 
+ ![alt text](<Screenshot 2026-12-23 010433.png>) 
+ ![alt text](<Screenshot 2026-12-23 010555.png>)
