@@ -64,3 +64,28 @@ STEPS TAKEN & OBSERVED CHANGES BY STATE
    - CPU: 0 vCPU scheduling; no warm Reset is available because no live OS session exists.
    - RAM: Volatile guest RAM contents are discarded (unlike a clean resume from Suspend), which is why ESXi warns of potential data loss.
    - Datastore Browser: Only persistent disk/config/log files remain on datastore1; any unsaved in-memory state or suspended checkpoint discarded by a hard power-off is gone.
+
+
+
+
+1. Powered On
+What you see: 7 files starting with furkaansubuntulab... plus vmx-furkaansubunt... at the bottom (all 7 vmware.log files remain untouched).
+Why it stays: ESXi keeps two active temporary swap files (.vswp) on the datastore to back the VM's running memory while it is powered on.
+
+2. Powered Off
+What you see: Only 5 permanent files starting with furkaansubuntulab... remain, and vmx-furkaansubunt... disappears (all 7 vmware.log files remain untouched).
+Why it stays: Shutting down clears active RAM completely, so ESXi deletes the temporary .vswp swap files and only keeps permanent disk, BIOS, and configuration files (.vmdk, -flat.vmdk, .vmx, .vmxf, .nvram).
+
+3. Suspended
+What you see: 6 files starting with furkaansubuntulab... remain, while vmx-furkaansubunt... disappears (all 7 vmware.log files remain untouched).
+Why it stays: The 6th file is furkaansubuntulab.vmss (VMware Suspended State), which ESXi keeps on the datastore to store your VM's active RAM so your exact session can reload when resumed.
+
+![alt text](<Screenshot 2026-12-23 030959.png>)
+ ![alt text](<Screenshot 2026-12-23 031031.png>) 
+ ![alt text](<Screenshot 2026-12-23 031121.png>) 
+ ![alt text](<Screenshot 2026-12-23 031213.png>)
+ ![alt text](<Screenshot 2026-12-23 031229.png>) 
+ ![alt text](<Screenshot 2026-12-23 031248.png>) 
+ ![alt text](<Screenshot 2026-12-23 031521.png>) 
+ ![alt text](<Screenshot 2026-12-23 031555.png>)
+ 
