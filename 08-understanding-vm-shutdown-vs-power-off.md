@@ -61,13 +61,12 @@ Date           : 2026-12-25
                     unmounts.
    - Data Safety    : Command shutdown is preferred for production/stateful
                     VMs; reserve Direct Power Off for hung VMs that do not
-                    respond to guest OS commands.
-
-                    ![alt text](<Screenshot 2026-12-25 072328-1.png>)
-                    ![alt text](<Screenshot 2026-12-25 072820-1.png>) 
-                    ![alt text](<Screenshot 2026-12-25 072349-1.png>) 
-                    ![alt text](<Screenshot 2026-12-25 072416-1.png>) 
-                    ![alt text](<Screenshot 2026-12-25 072447-1.png>) 
-                    ![alt text](<Screenshot 2026-12-25 072735-1.png>) 
-                    ![alt text](<Screenshot 2026-12-25 072745-1.png>)
+                    respond to guest OS commands
+![alt text](<Screenshot 2026-12-25 072328-1.png>)
+![alt text](<Screenshot 2026-12-25 072820-1.png>)
+![alt text](<Screenshot 2026-12-25 072349-1.png>) 
+![alt text](<Screenshot 2026-12-25 072416-1.png>) 
+![alt text](<Screenshot 2026-12-25 072447-1.png>) 
+![alt text](<Screenshot 2026-12-25 072735-1.png>) 
+![alt text](<Screenshot 2026-12-25 072745-1.png>)
                      
