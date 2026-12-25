@@ -62,3 +62,12 @@ Date           : 2026-12-25
    - Data Safety    : Command shutdown is preferred for production/stateful
                     VMs; reserve Direct Power Off for hung VMs that do not
                     respond to guest OS commands.
+
+                    ![alt text](<Screenshot 2026-12-25 072328.png>)
+                    ![alt text](<Screenshot 2026-12-25 072820.png>) 
+                    ![alt text](<Screenshot 2026-12-25 072349.png>) 
+                    ![alt text](<Screenshot 2026-12-25 072416.png>) 
+                    ![alt text](<Screenshot 2026-12-25 072447.png>) 
+                    ![alt text](<Screenshot 2026-12-25 072735.png>) 
+                    ![alt text](<Screenshot 2026-12-25 072745.png>)
+                    
